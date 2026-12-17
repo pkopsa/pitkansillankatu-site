@@ -77,7 +77,7 @@ const jsonLd = {
       "@id": `${BASE_URL}/#apartment`,
       name: "Pitkänsillankatu 33 A 13",
       description:
-        "Muuttovalmis sijoitusasunto Kokkolan ydinkeskustassa. 69 m², ylin asuinkerros, bruttovuokratuotto 9–16 %. Kalustettavissa yritysvuokraukseen.",
+        "Muuttovalmis sijoitusasunto Kokkolan ydinkeskustassa. 69 m², ylin asuinkerros, bruttovuokratuotto 10–17 %. Kalustettavissa yritysvuokraukseen.",
       url: BASE_URL,
       image: `${BASE_URL}${OG_IMAGE}`,
       sameAs: [AIRBNB_URL],
@@ -107,7 +107,7 @@ const jsonLd = {
         {
           "@type": "Offer",
           name: "Myynti",
-          price: 89000,
+          price: 84900,
           priceCurrency: "EUR",
           availability: "https://schema.org/InStock",
           offeredBy: {
