@@ -11,9 +11,9 @@ export const translations = {
     heroLine1: "Valoisa koti tai",
     heroLine2: "huipputuottava\nsijoitus",
     heroLine3: "ydinkeskustasta",
-    heroSub: "Pitkänsillankatu 33 A 13 · 69 m² · Ylin asuinkerros · 89 000 €",
+    heroSub: "Pitkänsillankatu 33 A 13 · 69 m² · Ylin asuinkerros · 84 900 €",
     heroAddress: "Pitkänsillankatu 33 A 13 historiallisessa Rexin talossa\u00A0· 69\u00A0m²\u00A0· Ylin asuinkerros",
-    heroPrice: "89 000 €",
+    heroPrice: "84 900 €",
     heroBtn: "Ota yhteyttä",
     heroEtuoviBtn: "Katso ilmoitus Etuovessa",
     heroScroll: "Tutustu",
@@ -33,7 +33,7 @@ export const translations = {
     detailFloor: "Kerros",
     detailFloorSub: "Ei ylänaapuria",
     detailPrice: "Hinta",
-    detailPriceVal: "89 000",
+    detailPriceVal: "84 900",
     detailPriceSub: "Velaton",
     detailMaint: "Vastike",
     detailMaintVal: "325,80",
@@ -44,7 +44,7 @@ export const translations = {
     factPlotValue: "Oma, 1\u00A0373\u00A0m²",
     factAvailLabel: "Vapautuminen",
     factAvailValue: "Sopimuksen mukaan",
-    detailPriceBreakdown: "Velaton hinta 89\u00A0000\u00A0€ = myyntihinta 84\u00A0533,20\u00A0€ + velkaosuus 4\u00A0466,80\u00A0€ (1\u00A0289,86\u00A0€/m²). Yhtiövelan voi maksaa pois.",
+    detailPriceBreakdown: "Velaton hinta 84\u00A0900\u00A0€ = myyntihinta 80\u00A0433,20\u00A0€ + velkaosuus 4\u00A0466,80\u00A0€ (1\u00A0230,43\u00A0€/m²). Yhtiövelan voi maksaa pois.",
     airUnitNote: "Asunnossa oleva korvausilmalaite on osakkaan muutostyönä asennuttama; sen ylläpito, huolto ja mahdolliset poistokustannukset kuuluvat osakkaalle.",
 
     // Sijoittajalle
@@ -59,7 +59,7 @@ export const translations = {
     netLabel: "Nettotuotto",
     netSub: "vuodessa",
     netDesc: "Vastikekulujen jälkeen laskettuna",
-    investorSummary: "Hankintahinta 89\u00A0000\u00A0€ ja yhtiövastike 325,80\u00A0€/kk tekevät tästä yhden Kokkolan houkuttelevimmista sijoitusasunnoista.",
+    investorSummary: "Hankintahinta 84\u00A0900\u00A0€ ja yhtiövastike 325,80\u00A0€/kk tekevät tästä yhden Kokkolan houkuttelevimmista sijoitusasunnoista.",
 
     // Muuttovalmis
     readyTitle: "Muuttovalmis & freesi",
@@ -121,7 +121,7 @@ export const translations = {
     maintLine1: "Kunnossapito-",
     maintLine2: "tarveselvitys",
     maintDownload: "Lataa PDF ↓",
-    footer: "Pitkänsillankatu 33 A 13 · 67100 Kokkola · 69 m² · 89 000 €",
+    footer: "Pitkänsillankatu 33 A 13 · 67100 Kokkola · 69 m² · 84 900 €",
 
     // Yhteydenottolomake
     formBadge: "Lomake",
@@ -172,13 +172,13 @@ export const translations = {
 
     // Tuottolaskelma
     yieldTitle: "Tuottolaskelma sijoittajalle",
-    yieldBasis: "Huoneistoala 69\u00A0m²\u00A0· Yhtiövastike 325,80\u00A0€/kk (hoito 269,10 + pääoma 56,70)\u00A0· Velaton hinta 89\u00A0000\u00A0€",
+    yieldBasis: "Huoneistoala 69\u00A0m²\u00A0· Yhtiövastike 325,80\u00A0€/kk (hoito 269,10 + pääoma 56,70)\u00A0· Velaton hinta 84\u00A0900\u00A0€",
     yieldScenALabel: "Skenaario A — Konservatiivinen",
-    yieldScenADetails: "Vuokra 700\u00A0€/kk − yhtiövastike 325,80\u00A0€ = nettovuokra ~374\u00A0€/kk\u00A0· Kassavirta ~4\u00A0490\u00A0€ / 89\u00A0000\u00A0€ = ~5\u00A0%\u00A0· Sijoitustuotto ~6\u00A0%",
+    yieldScenADetails: "Vuokra 700\u00A0€/kk − yhtiövastike 325,80\u00A0€ = nettovuokra ~374\u00A0€/kk\u00A0· Kassavirta ~4\u00A0490\u00A0€ / 84\u00A0900\u00A0€ = ~5\u00A0%\u00A0· Sijoitustuotto ~6\u00A0%",
     yieldScenBLabel: "Skenaario B — Markkinataso",
-    yieldScenBDetails: "Vuokra 750\u00A0€/kk − yhtiövastike 325,80\u00A0€ = nettovuokra ~424\u00A0€/kk\u00A0· Kassavirta ~5\u00A0090\u00A0€ / 89\u00A0000\u00A0€ = ~6\u00A0%\u00A0· Sijoitustuotto ~6\u00A0%",
+    yieldScenBDetails: "Vuokra 750\u00A0€/kk − yhtiövastike 325,80\u00A0€ = nettovuokra ~424\u00A0€/kk\u00A0· Kassavirta ~5\u00A0090\u00A0€ / 84\u00A0900\u00A0€ = ~6\u00A0%\u00A0· Sijoitustuotto ~6\u00A0%",
     yieldScenCLabel: "Skenaario C — Kalustettuna yrityksille",
-    yieldScenCDetails: "Vuokra 1200\u00A0€/kk − yhtiövastike 325,80\u00A0€ = nettovuokra ~874\u00A0€/kk\u00A0· Kassavirta ~10\u00A0490\u00A0€ / 89\u00A0000\u00A0€ = ~12\u00A0%\u00A0· Sijoitustuotto ~12\u00A0%",
+    yieldScenCDetails: "Vuokra 1200\u00A0€/kk − yhtiövastike 325,80\u00A0€ = nettovuokra ~874\u00A0€/kk\u00A0· Kassavirta ~10\u00A0490\u00A0€ / 84\u00A0900\u00A0€ = ~12\u00A0%\u00A0· Sijoitustuotto ~12\u00A0%",
     yieldDisclaimer: "Tuottolaskelma on suuntaa-antava ennen veroja.",
 
     // Tulevat remontit
@@ -243,9 +243,9 @@ export const translations = {
     heroLine1: "Ett ljust hem eller",
     heroLine2: "toppavkastande\ninvestering",
     heroLine3: "i stadskärnan",
-    heroSub: "Pitkänsillankatu 33 A 13 · 69 m² · Översta bostadsvåningen · 89 000 €",
+    heroSub: "Pitkänsillankatu 33 A 13 · 69 m² · Översta bostadsvåningen · 84 900 €",
     heroAddress: "Pitkänsillankatu 33 A 13 i det historiska Rex-huset\u00A0· 69\u00A0m²\u00A0· Översta bostadsvåningen",
-    heroPrice: "89 000 €",
+    heroPrice: "84 900 €",
     heroBtn: "Kontakta oss",
     heroEtuoviBtn: "Se annonsen på Etuovi",
     heroScroll: "Utforska",
@@ -264,7 +264,7 @@ export const translations = {
     detailFloor: "Våning",
     detailFloorSub: "Ingen granne ovan",
     detailPrice: "Pris",
-    detailPriceVal: "89 000",
+    detailPriceVal: "84 900",
     detailPriceSub: "Skuldfritt",
     detailMaint: "Vederlag",
     detailMaintVal: "325,80",
@@ -275,7 +275,7 @@ export const translations = {
     factPlotValue: "Egen, 1\u00A0373\u00A0m²",
     factAvailLabel: "Tillträde",
     factAvailValue: "Enligt överenskommelse",
-    detailPriceBreakdown: "Skuldfritt pris 89\u00A0000\u00A0€ = försäljningspris 84\u00A0533,20\u00A0€ + skuldandel 4\u00A0466,80\u00A0€ (1\u00A0289,86\u00A0€/m²). Bolagslånet kan betalas bort.",
+    detailPriceBreakdown: "Skuldfritt pris 84\u00A0900\u00A0€ = försäljningspris 80\u00A0433,20\u00A0€ + skuldandel 4\u00A0466,80\u00A0€ (1\u00A0230,43\u00A0€/m²). Bolagslånet kan betalas bort.",
     airUnitNote: "Ersättningsluftsaggregatet i lägenheten har installerats av delägaren som ett ändringsarbete; delägaren ansvarar för dess underhåll, service och eventuella kostnader för borttagning.",
 
     investorBadge: "För investeraren",
@@ -289,7 +289,7 @@ export const translations = {
     netLabel: "Nettoavkastning",
     netSub: "per år",
     netDesc: "Beräknat efter vederlagsavgifter",
-    investorSummary: "Anskaffningspriset 89\u00A0000\u00A0€ och bolagsvederlaget 325,80\u00A0€/mån gör detta till en av Karlebys mest attraktiva investeringslägenheter.",
+    investorSummary: "Anskaffningspriset 84\u00A0900\u00A0€ och bolagsvederlaget 325,80\u00A0€/mån gör detta till en av Karlebys mest attraktiva investeringslägenheter.",
 
     readyTitle: "Inflyttningsklar & fräsch",
     readySub: "Inget renoveringsbehov — du kan hyra ut eller flytta in direkt",
@@ -346,7 +346,7 @@ export const translations = {
     maintLine1: "Underhålls-",
     maintLine2: "utredning",
     maintDownload: "Ladda PDF ↓",
-    footer: "Pitkänsillankatu 33 A 13 · 67100 Karleby · 69 m² · 89 000 €",
+    footer: "Pitkänsillankatu 33 A 13 · 67100 Karleby · 69 m² · 84 900 €",
 
     formBadge: "Formulär",
     formTitle: "Skicka meddelande",
@@ -396,13 +396,13 @@ export const translations = {
 
     // Avkastningsberäkning
     yieldTitle: "Avkastningsberäkning för investeraren",
-    yieldBasis: "Lägenhetsyta 69\u00A0m²\u00A0· Bolagsvederlag 325,80\u00A0€/mån (underhåll 269,10 + kapital 56,70)\u00A0· Skuldfritt pris 89\u00A0000\u00A0€",
+    yieldBasis: "Lägenhetsyta 69\u00A0m²\u00A0· Bolagsvederlag 325,80\u00A0€/mån (underhåll 269,10 + kapital 56,70)\u00A0· Skuldfritt pris 84\u00A0900\u00A0€",
     yieldScenALabel: "Scenario A — Konservativt",
-    yieldScenADetails: "Hyra 700\u00A0€/mån − bolagsvederlag 325,80\u00A0€ = nettohyra ~374\u00A0€/mån\u00A0· Kassaflöde ~4\u00A0490\u00A0€ / 89\u00A0000\u00A0€ = ~5\u00A0%\u00A0· Investeringsavk. ~6\u00A0%",
+    yieldScenADetails: "Hyra 700\u00A0€/mån − bolagsvederlag 325,80\u00A0€ = nettohyra ~374\u00A0€/mån\u00A0· Kassaflöde ~4\u00A0490\u00A0€ / 84\u00A0900\u00A0€ = ~5\u00A0%\u00A0· Investeringsavk. ~6\u00A0%",
     yieldScenBLabel: "Scenario B — Marknadsnivå",
-    yieldScenBDetails: "Hyra 750\u00A0€/mån − bolagsvederlag 325,80\u00A0€ = nettohyra ~424\u00A0€/mån\u00A0· Kassaflöde ~5\u00A0090\u00A0€ / 89\u00A0000\u00A0€ = ~6\u00A0%\u00A0· Investeringsavk. ~6\u00A0%",
+    yieldScenBDetails: "Hyra 750\u00A0€/mån − bolagsvederlag 325,80\u00A0€ = nettohyra ~424\u00A0€/mån\u00A0· Kassaflöde ~5\u00A0090\u00A0€ / 84\u00A0900\u00A0€ = ~6\u00A0%\u00A0· Investeringsavk. ~6\u00A0%",
     yieldScenCLabel: "Scenario C — Möblerat för företag",
-    yieldScenCDetails: "Hyra 1200\u00A0€/mån − bolagsvederlag 325,80\u00A0€ = nettohyra ~874\u00A0€/mån\u00A0· Kassaflöde ~10\u00A0490\u00A0€ / 89\u00A0000\u00A0€ = ~12\u00A0%\u00A0· Investeringsavk. ~12\u00A0%",
+    yieldScenCDetails: "Hyra 1200\u00A0€/mån − bolagsvederlag 325,80\u00A0€ = nettohyra ~874\u00A0€/mån\u00A0· Kassaflöde ~10\u00A0490\u00A0€ / 84\u00A0900\u00A0€ = ~12\u00A0%\u00A0· Investeringsavk. ~12\u00A0%",
     yieldDisclaimer: "Avkastningsberäkningen är vägledande före skatt.",
 
     // Kommande renoveringar
@@ -466,9 +466,9 @@ export const translations = {
     heroLine1: "A bright home or",
     heroLine2: "top-yield\ninvestment",
     heroLine3: "in the city centre",
-    heroSub: "Pitkänsillankatu 33 A 13 · 69 m² · Top residential floor · €89,000",
+    heroSub: "Pitkänsillankatu 33 A 13 · 69 m² · Top residential floor · €84,900",
     heroAddress: "Pitkänsillankatu 33 A 13 in the historic Rex building\u00A0· 69\u00A0m²\u00A0· Top residential floor",
-    heroPrice: "89 000 €",
+    heroPrice: "84 900 €",
     heroBtn: "Contact us",
     heroEtuoviBtn: "View the listing on Etuovi",
     heroScroll: "Explore",
@@ -487,7 +487,7 @@ export const translations = {
     detailFloor: "Floor",
     detailFloorSub: "No upstairs neighbour",
     detailPrice: "Price",
-    detailPriceVal: "89,000",
+    detailPriceVal: "84,900",
     detailPriceSub: "Debt-free",
     detailMaint: "Maintenance",
     detailMaintVal: "325.80",
@@ -498,7 +498,7 @@ export const translations = {
     factPlotValue: "Owned, 1,373\u00A0m²",
     factAvailLabel: "Available",
     factAvailValue: "By agreement",
-    detailPriceBreakdown: "Debt-free price €89,000 = sales price €84,533.20 + share of company debt €4,466.80 (€1,289.86/m²). The company debt share can be paid off.",
+    detailPriceBreakdown: "Debt-free price €84,900 = sales price €80,433.20 + share of company debt €4,466.80 (€1,230.43/m²). The company debt share can be paid off.",
     airUnitNote: "The make-up air unit in the apartment was installed by the shareholder as an alteration; its upkeep, servicing and any removal costs are the shareholder's responsibility.",
 
     investorBadge: "For investors",
@@ -512,7 +512,7 @@ export const translations = {
     netLabel: "Net yield",
     netSub: "per year",
     netDesc: "Calculated after maintenance fees",
-    investorSummary: "The acquisition price of €89,000 and the housing company charge of €325.80/mo make this one of Kokkola's most attractive investment apartments.",
+    investorSummary: "The acquisition price of €84,900 and the housing company charge of €325.80/mo make this one of Kokkola's most attractive investment apartments.",
 
     readyTitle: "Move-in ready & fresh",
     readySub: "No renovation needed — rent out or move in immediately",
@@ -569,7 +569,7 @@ export const translations = {
     maintLine1: "Maintenance",
     maintLine2: "Report",
     maintDownload: "Download PDF ↓",
-    footer: "Pitkänsillankatu 33 A 13 · 67100 Kokkola · 69 m² · €89,000",
+    footer: "Pitkänsillankatu 33 A 13 · 67100 Kokkola · 69 m² · €84,900",
 
     formBadge: "Form",
     formTitle: "Send a message",
@@ -619,13 +619,13 @@ export const translations = {
 
     // Yield calculation
     yieldTitle: "Yield Calculation for Investors",
-    yieldBasis: "Floor area 69\u00A0m²\u00A0· Housing company charge €325.80/mo (maintenance 269.10 + capital 56.70)\u00A0· Debt-free price €89,000",
+    yieldBasis: "Floor area 69\u00A0m²\u00A0· Housing company charge €325.80/mo (maintenance 269.10 + capital 56.70)\u00A0· Debt-free price €84,900",
     yieldScenALabel: "Scenario A — Conservative",
-    yieldScenADetails: "Rent €700/mo − housing company charge €325.80 = net rent ~€374/mo\u00A0· Cash yield ~€4,490 / €89,000 = ~5%\u00A0· Investment yield ~6%",
+    yieldScenADetails: "Rent €700/mo − housing company charge €325.80 = net rent ~€374/mo\u00A0· Cash yield ~€4,490 / €84,900 = ~5%\u00A0· Investment yield ~6%",
     yieldScenBLabel: "Scenario B — Market rate",
-    yieldScenBDetails: "Rent €750/mo − housing company charge €325.80 = net rent ~€424/mo\u00A0· Cash yield ~€5,090 / €89,000 = ~6%\u00A0· Investment yield ~6%",
+    yieldScenBDetails: "Rent €750/mo − housing company charge €325.80 = net rent ~€424/mo\u00A0· Cash yield ~€5,090 / €84,900 = ~6%\u00A0· Investment yield ~6%",
     yieldScenCLabel: "Scenario C — Furnished for companies",
-    yieldScenCDetails: "Rent €1200/mo − housing company charge €325.80 = net rent ~€874/mo\u00A0· Cash yield ~€10,490 / €89,000 = ~12%\u00A0· Investment yield ~12%",
+    yieldScenCDetails: "Rent €1200/mo − housing company charge €325.80 = net rent ~€874/mo\u00A0· Cash yield ~€10,490 / €84,900 = ~12%\u00A0· Investment yield ~12%",
     yieldDisclaimer: "Yield calculation is indicative before taxes.",
 
     // Upcoming renovations

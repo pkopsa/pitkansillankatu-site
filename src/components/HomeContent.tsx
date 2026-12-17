@@ -440,7 +440,7 @@ export default function HomeContent({ lang }: { lang: Lang }) {
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 lg:gap-8 mb-8 lg:mb-16">
             {[
-              { label: t.grossLabel, value: "9–16 %",     sub: t.grossSub, desc: t.grossDesc },
+              { label: t.grossLabel, value: "10–17 %",     sub: t.grossSub, desc: t.grossDesc },
               { label: t.rentLabel,  value: "700–1200",   sub: t.rentSub,  desc: t.rentDesc  },
               { label: t.netLabel,   value: "5–12 %",     sub: t.netSub,   desc: t.netDesc   },
             ].map((item, i) => (
